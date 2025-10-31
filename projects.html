@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toheed Ahmad - Projects</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #333, #555);
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+            position: relative;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #007bff, #28a745);
+        }
+        nav {
+            background-color: #444;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.3s;
+        }
+        nav a:hover {
+            color: #007bff;
+            transform: scale(1.1);
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+        .project {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            overflow: hidden;
+        }
+        .project:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .project img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .project h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        .project p {
+            margin-bottom: 15px;
+        }
+        .project .tech {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .project .status {
+            margin-bottom: 15px;
+        }
+        .progress-bar {
+            background-color: #e9ecef;
+            border-radius: 10px;
+            height: 10px;
+            margin-bottom: 10px;
+        }
+        .progress {
+            background: linear-gradient(90deg, #007bff, #28a745);
+            height: 100%;
+            border-radius: 10px;
+        }
+        .project a {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.3s;
+            margin-right: 10px;
+        }
+        .project a:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+        .cta {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .cta a {
+            background-color: #28a745;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            transition: background-color 0.3s;
+        }
+        .cta a:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Toheed Ahmad - Projects</h1>
+        <p>Showcasing Innovative Solutions and Professional Work</p>
+    </header>
+    <nav>
+        <a href="./index2.html">Home</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <img src="https://via.placeholder.com/350x200?text=AI+Chatbot" alt="AI Chatbot Project">
+                <h3>AI Chatbot</h3>
+                <p>A conversational AI application that uses natural language processing to interact with users. It learns from conversations and provides intelligent responses.</p>
+                <div class="tech">Technologies: Python, TensorFlow, Flask</div>
+                <div class="status">Completion: <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div></div>
+                <a href="https://github.com/toheedahmad/ai-chatbot" target="_blank">View on GitHub</a>
+                <a href="#" target="_blank">Live Demo</a>
+            </div>
+            <div class="project">
+                <img src="https://via.placeholder.com/350x200?text=E-Commerce+Site" alt="E-Commerce Website Project">
+                <h3>E-Commerce Website</h3>
+                <p>A full-stack e-commerce platform with user authentication, product listings, shopping cart, and secure payment integration.</p>
+                <div class="tech">Technologies: React, Node.js, MongoDB, Stripe</div>
+                <div class="status">Completion: <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div></div>
+                <a href="https://github.com/toheedahmad/ecommerce-site" target="_blank">View on GitHub</a>
+                <a href="https://toheedahmad-ecommerce.herokuapp.com" target="_blank">Live Demo</a>
+            </div>
+            <div class="project">
+                <img src="https://via.placeholder.com/350x200?text=Data+Visualization" alt="Data Visualization Tool Project">
+                <h3>Data Visualization Tool</h3>
+                <p>An interactive web tool for visualizing complex datasets with customizable charts, filters, and export options.</p>
+                <div class="tech">Technologies: D3.js, JavaScript, HTML5, CSS3</div>
+                <div class="status">Completion: <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                <a href="https://github.com/toheedahmad/data-viz-tool" target="_blank">View on GitHub</a>
+            </div>
+            <div class="project">
+                <img src="https://via.placeholder.com/350x200?text=Task+Manager+App" alt="Mobile App Project">
+                <h3>Mobile App for Task Management</h3>
+                <p>A cross-platform mobile app for managing daily tasks, with features like reminders, categories, and cloud synchronization.</p>
+                <div class="tech">Technologies: React Native, Firebase, Redux</div>
+                <div class="status">Completion: <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div></div>
+                <a href="https://github.com/toheedahmad/task-manager-app" target="_blank">View on GitHub</a>
+            </div>
+        </div>
+        <div class="cta">
+            <h3>Interested in Collaborating?</h3>
+            <a href="index.html#contact">Get In Touch</a>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 Toheed Ahmad. All rights reserved.</p>
+    </footer>
+</body>
+</html>
